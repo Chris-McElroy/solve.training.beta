@@ -286,10 +286,10 @@ let methods: [Method] = [
                  setup: pllSetup, highlights: pllHighlights),
             
             Case(ID: "Na", name: "Na", step: "pll", group: "N", status: .training,
-                 alg: Alg("R U R' U R U R' F' R U R' U' R' F R2 U' R' U2 R U' R'")!,
+                 premoves: [], alg: Alg("R U R' U R U R' F' R U R' U' R' F R2 U' R' U2 R U' R'")!,
                  setup: pllSetup, highlights: pllHighlights),
             Case(ID: "Nb", name: "Nb", step: "pll", group: "N", status: .training,
-                 alg: Alg("L' U' L U' L' U' L F L' U' L U L F' L2' U L U2' L' U L")!,
+                 premoves: [], alg: Alg("L' U' L U' L' U' L F L' U' L U L F' L2' U L U2' L' U L")!,
                  setup: pllLeftySetup, highlights: pllHighlights),
             
             Case(ID: "Ga", name: "Ga", step: "pll", group: "G", status: .training,
