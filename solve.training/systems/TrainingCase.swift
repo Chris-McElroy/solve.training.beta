@@ -144,6 +144,10 @@ class TrainingCase: Equatable {
         guard !Manager.main.finished else { return }
         guard progress < moveInputs.count else { return }
         
+        Manager.main.finished = true
+        return
+        /*
+         
         if inputChr == " " {
             cube.transparent.toggle()
             cube.update.toggle()
@@ -168,6 +172,7 @@ class TrainingCase: Equatable {
         if progress == textBits.count {
             Manager.main.finished = true
         }
+         */
     }
     
     func reset() {

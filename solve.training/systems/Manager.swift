@@ -8,7 +8,7 @@
 import SwiftUI
 import Combine
 
-let chris: Bool = false
+let chris: Bool = true
 
 class Manager: ObservableObject {
     static var main = Manager()
